@@ -1,5 +1,5 @@
 import pytest
-from insightvm_client.insightvm_client import InsightVMClient
+from clients.insightvm_client import InsightVMClient
 
 def test_http_error(monkeypatch):
 

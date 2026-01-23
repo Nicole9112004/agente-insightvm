@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "sources": [
+      "insightvm"
+    ]
+  },
+  "insightvm": {
+    "assets": {
+      "error": "HTTPSConnectionPool(host='192.168.18.207', port=3780): Max retries exceeded with url: /assets?page=0&size=200 (Caused by ConnectTimeoutError(<HTTPSConnection(host='192.168.18.207', port=3780) at 0x12b79759d10>, 'Connection to 192.168.18.207 timed out. (connect timeout=30)'))"
+    },
+    "vulnerabilities": {
+      "error": "HTTPSConnectionPool(host='192.168.18.207', port=3780): Max retries exceeded with url: /vulnerabilities?page=0&size=200 (Caused by ConnectTimeoutError(<HTTPSConnection(host='192.168.18.207', port=3780) at 0x12b7975afd0>, 'Connection to 192.168.18.207 timed out. (connect timeout=30)'))"
+    }
+  }
+}

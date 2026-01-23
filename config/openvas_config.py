@@ -1,3 +1,0 @@
-OPENVAS_HOST = "127.0.0.1"
-OPENVAS_USER = "admin"
-OPENVAS_PASSWORD = "admin"

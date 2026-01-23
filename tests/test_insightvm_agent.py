@@ -1,4 +1,4 @@
-from services.insightvm_agent import InsightVMAgent
+from agents.insightvm_agent import InsightVMAgent
 
 class DummyClient:
     def get(self, endpoint, params=None):
